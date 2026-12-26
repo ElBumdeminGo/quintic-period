@@ -51,7 +51,7 @@ Join $0$ in the $x$-plane to the five finite branch points $b_j=-\rho\zeta^j$. L
 The right-hand diagram records which endpoints are joined. The lifted star is a graph with five edges from $Q_-$ to $Q_+$. The complement of the star on the sphere is an open disk with just one branch point, infinity. Its double cover branched there is again a disk. Thus the lifted graph has one face, whose boundary traverses every edge once in each direction. Attaching that face imposes no relation on the graph's integral cycles. Consequently
 
 $$
-H_1(C,\mathbb Z)=\left\{\sum_{j=0}^4 c_j e_j \ \middle|\ c_j\in\mathbb Z,\quad\sum_{j=0}^4c_j=0\right\}.
+H_1(C,\mathbb Z)=\left\lbrace\sum_{j=0}^4 c_j e_j \ \middle|\ c_j\in\mathbb Z,\quad\sum_{j=0}^4c_j=0\right\rbrace.
 $$
 
 Substitution of $x=-\zeta^j t$ on each sheet gives
@@ -133,6 +133,8 @@ $$
 $$
 
 Consequently $\int_0^1 dx/\sqrt{1+4x^5}=\frac{3+\sqrt5}{2}J_1$.
+
+This also identifies the real oval in the question. Its positive half runs all the way from $-\rho$ to infinity. The negative half returns on the other sheet, so the oval contributes $2(B+(\sqrt5-1)B)=2\sqrt5 B$. The truncated path over $[-\rho,0]$ has distinct endpoints $Q_-$ and $Q_+$.
 
 Run **`python check.py`** with Python 3.9+ and no dependencies. The script checks the polynomial identity, the integer and cyclotomic arithmetic, and independent rational enclosures of all four integrals. The topological argument and the use of Abel's theorem are proved or cited above. The proof does not use a decimal fit.
 
